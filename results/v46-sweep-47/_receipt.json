@@ -1,0 +1,27 @@
+{
+  "id": "v46-sweep-47",
+  "status": "ok",
+  "started_at": "2026-12-29T14:59:28+00:00",
+  "finished_at": "2026-12-29T14:59:28+00:00",
+  "duration_sec": 0.02,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "SWEEP_SHARD.json",
+      "bytes": 3969
+    },
+    {
+      "path": "job.py",
+      "bytes": 4122
+    }
+  ],
+  "stdout_tail": "\n[stderr]\n/home/runner/work/cloud-open-30/cloud-open-30/results/v46-sweep-47/job.py:4: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).\n  P[\"receipt_at\"]=datetime.datetime.utcnow().isoformat()\n",
+  "exit_code": 0
+}
