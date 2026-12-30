@@ -1,0 +1,21 @@
+{
+  "key_id": "K48",
+  "generation": 1,
+  "salt": "4eb5d4803e15a0002132a7a32951e12a",
+  "owner_name": "陈",
+  "owner_uid": "e6cd3eea-d77b-4424-b508-0bf006b24474",
+  "base_fp": "8ffe6889989e",
+  "server_repo": "lixinyu-husn/cloud-open-30",
+  "envelope": "keys/K48-gen1.enc",
+  "cron": "47 */2 * * *",
+  "concurrency_group": "eternal-K48",
+  "triad_group": "T16",
+  "triad_role": "C",
+  "peers": [
+    "K46",
+    "K47",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
